@@ -27,26 +27,26 @@ public class Main{
         System.out.print("What value do you want to convert?: ");
         weight = scanner.nextDouble();
 
-        if(choice == 1){
+        switch (choice) {
+            case 1 -> {
             newWeight = weight*1000;
             System.out.printf("%,.2fg to mg is: %,.2fmg", weight, newWeight);
-        }
-        else if(choice == 2){
+            }
+            case 2 -> {
             newWeight = weight/1000;
             System.out.printf("%,.2fmg to g is: %,.3fg", weight, newWeight);
-        }
-        else if(choice == 3){
+            }
+            case 3 -> {
             newWeight = weight/1000;
             System.out.printf("%,.2fg to kg is: %,.3fkg", weight, newWeight);
-        }
-        else if(choice == 4){
+            }
+            case 4 -> {
             newWeight = weight*1000;
             System.out.printf("%,.2fkg to g is: %,.2fg", weight, newWeight);
-        }
-        else{
-            System.out.println("This option is not available");
-        }
-
+            }
+            default -> System.out.println("This option is not available");
+        }  
         scanner.close();
     }
 }
+        
