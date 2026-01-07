@@ -1,18 +1,63 @@
-## Getting Started
+# Weight Converter (Java) ⚖️
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A simple console-based **Weight Converter** written in Java.  
+This is my third program developed entirely using Java, created to practice basic concepts such as variables, conditionals, user input, and formatted output.
 
-## Folder Structure
+---
 
-The workspace contains two folders by default, where:
+## 💻 Technologies Used
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- Java
+- `Scanner` class for user input
+- Console output with `System.out.printf`
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+---
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## 📚 Project Purpose
 
-## Dependency Management
+This project was developed to practice and reinforce:
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+* Programming logic
+* Java syntax and structure
+* Basic input/output handling
+* Mathematical calculations in Java
+* Using if/else if conditionals
+* Formatting numerical output with printf
+
+It is part of my personal portfolio and represents my first steps into Java development.
+
+---
+
+## ▶️ How It Works
+
+1. The program displays a menu with conversion options.
+2. The user selects one option by typing a number.
+3. The user enters the value they want to convert.
+4. The program calculates and displays the converted value.
+
+---
+
+## 📌 Features
+
+The program allows the user to convert weights between different units:
+
+- Grams (g) → Milligrams (mg)
+- Milligrams (mg) → Grams (g)
+- Grams (g) → Kilograms (kg)
+- Kilograms (kg) → Grams (g)
+
+---
+
+## 🚀 How to Run
+
+1. Make sure you have Java installed.
+2. Clone this repository:
+3. Compile the program:
+   ```
+   javac Main.java
+   ```
+4. Run the program:
+    ```
+    java Main
+    ```
+
